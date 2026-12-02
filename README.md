@@ -93,7 +93,7 @@
 
 | Project | รายละเอียด |
 |---|---|
-| [**Nuclear Energy Lab**](https://github.com/jirayu-ct-dev/nuclear-energy-lab) | เว็บจำลองฟิสิกส์นิวเคลียร์ภาษาไทย ตั้งแต่ฟิชชันหนึ่งครั้ง ปฏิกิริยาลูกโซ่ การควบคุมเครื่องปฏิกรณ์ PWR ไปจนถึงการผลิตไฟฟ้า ปรับแท่งควบคุมและอัตราการไหลได้ พร้อมชุดทดสอบสมดุลพลังงาน |
+| **Nuclear Energy Lab** | เว็บจำลองฟิสิกส์นิวเคลียร์ภาษาไทย ตั้งแต่ฟิชชันหนึ่งครั้ง ปฏิกิริยาลูกโซ่ การควบคุมเครื่องปฏิกรณ์ PWR ไปจนถึงการผลิตไฟฟ้า ปรับแท่งควบคุมและอัตราการไหลได้ พร้อมชุดทดสอบสมดุลพลังงาน<br>[Repo](https://github.com/jirayu-ct-dev/nuclear-energy-lab) · [Website](https://nuclear-energy-nu.vercel.app) |
 | [**Zoobot Galaxy Morphology**](https://github.com/jirayu-ct-dev/zoobot) | ศึกษาและทดลอง fine-tune [Zoobot](https://github.com/mwalmsley/zoobot) โมเดล deep learning ที่ฝึกจากคำตอบของอาสาสมัคร Galaxy Zoo เพื่อวิเคราะห์รูปร่างกาแล็กซี |
 
 ### AI & Chatbot
