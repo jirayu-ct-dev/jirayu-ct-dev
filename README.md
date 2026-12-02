@@ -94,6 +94,7 @@
 | Project | รายละเอียด |
 |---|---|
 | **Nuclear Energy Lab** | เว็บจำลองฟิสิกส์นิวเคลียร์ภาษาไทย ตั้งแต่ฟิชชันหนึ่งครั้ง ปฏิกิริยาลูกโซ่ การควบคุมเครื่องปฏิกรณ์ PWR ไปจนถึงการผลิตไฟฟ้า ปรับแท่งควบคุมและอัตราการไหลได้ พร้อมชุดทดสอบสมดุลพลังงาน<br>[Repo](https://github.com/jirayu-ct-dev/nuclear-energy-lab) · [Website](https://nuclear-energy-nu.vercel.app) |
+| **Stellar Life Lab** | เว็บ 3D สอนชีวิตของดาวฤกษ์ตั้งแต่เกิดจนจบ ปรับมวลแล้วดูชะตาของดาวเปลี่ยนตามแบบจำลอง พร้อมฉากระบบสุริยะ กาแล็กซี และหลุมดำหมุน (Kerr) ที่เห็นแรงโน้มถ่วงบิดแสง<br>[Repo](https://github.com/jirayu-ct-dev/stellar-life-lab) · [Website](https://stellar-life-lab.vercel.app) |
 | [**Zoobot Galaxy Morphology**](https://github.com/jirayu-ct-dev/zoobot) | ศึกษาและทดลอง fine-tune [Zoobot](https://github.com/mwalmsley/zoobot) โมเดล deep learning ที่ฝึกจากคำตอบของอาสาสมัคร Galaxy Zoo เพื่อวิเคราะห์รูปร่างกาแล็กซี |
 
 ### AI & Chatbot
